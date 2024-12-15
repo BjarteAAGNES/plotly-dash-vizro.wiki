@@ -57,4 +57,3 @@ NB: First time loading takes several seconds.
 * *Configuration approach with in-built best practices*, and the potential for customization and scalability through Dash.
 * <https://vizro.readthedocs.io/en/stable/pages/explanation/faq/#why-should-i-use-vizro>
 * example app: <https://py.cafe/vizro-official/vizro-iris-analysis>
-Welcome to the plotly-dash-vizro wiki!
