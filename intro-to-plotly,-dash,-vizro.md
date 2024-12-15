@@ -37,14 +37,14 @@ NB: First time loading takes several seconds.
 
 * [dash.html](https://dash.plotly.com/dash-html-components)
 * [dash.dcc](https://dash.plotly.com/dash-core-components) (*interactive components* using JavaScript, HTML, and CSS through React.js)
-* [Dash bootstrap](https://github.com/facultyai/dash-bootstrap-components) (layout styling)
-* [Dash Mantine](https://www.dash-mantine-components.com/) (grid layout structure)
-* [Dash AG Grid](https://dash.plotly.com/dash-ag-grid/) (data grid)  
+* [dash bootstrap](https://github.com/facultyai/dash-bootstrap-components) (layout styling)
+* [dash Mantine](https://www.dash-mantine-components.com/) (grid layout structure)
+* [dash AG Grid](https://dash.plotly.com/dash-ag-grid/) (data grid)  
 
 ## **plotly**
 
 * [plotly.express](https://plotly.com/python-api-reference/plotly.express.html) *high-level interface* for data visualizations.
-* [plotly.graph_objects](https://plotly.com/python-api-reference/plotly.graph_objects.html): *low-level interface* to figures, traces and layout
+* [plotly.graph_objects](https://plotly.com/python-api-reference/plotly.graph_objects.html) *low-level interface* to figures, traces and layout
 * [plotly visual themes](<https://plotly.com/python/templates/>)
 
 ## dataframes: pandas, polars, etc
