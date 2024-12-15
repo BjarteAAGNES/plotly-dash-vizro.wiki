@@ -47,7 +47,7 @@ NB: First time loading takes several seconds.
 * [plotly.graph_objects](https://plotly.com/python-api-reference/plotly.graph_objects.html) *low-level interface* to figures, traces and layout
 * [plotly visual themes](<https://plotly.com/python/templates/>)
 
-## full native support for [Pandas](https://pandas.pydata.org/), [Polars](https://pola.rs/), and [PyArrow](https://arrow.apache.org/docs/python/index.html),
+## Plotly.py 6.0 RC full native support for [Pandas](https://pandas.pydata.org/), [Polars](https://pola.rs/), and [PyArrow](https://arrow.apache.org/docs/python/index.html)
 
 * <https://plotly.com/blog/chart-smarter-not-harder-universal-dataframe-support/>
 * <https://github.com/plotly/plotly.py/blob/master/doc/python/px-arguments.md#input-data-as-non-pandas-dataframes>
